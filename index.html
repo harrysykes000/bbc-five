@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BBC Five</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #071426;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 25px;
+  background: #101f35;
+  border-bottom: 1px solid #34465f;
+}
+
+.logo {
+  font-size: 38px;
+  font-weight: 900;
+  letter-spacing: -2px;
+}
+
+.logo span {
+  font-weight: 400;
+  letter-spacing: 0;
+  margin-left: 5px;
+}
+
+.subtitle {
+  color: #aebdd0;
+  font-size: 11px;
+  letter-spacing: 5px;
+  margin-top: 8px;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+  padding: 15px 22px;
+  background: #0c1b30;
+  overflow-x: auto;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+main {
+  padding: 22px;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+.player {
+  background: #000;
+  aspect-ratio: 16 / 9;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  border-radius: 8px;
+  border: 1px solid #34465f;
+}
+
+.player strong {
+  font-size: 34px;
+}
+
+.player p {
+  color: #aebdd0;
+}
+
+.status {
+  color: #ff5252;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+h2 {
+  margin-top: 30px;
+}
+
+.programme {
+  background: #142640;
+  padding: 18px;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+
+.programme p {
+  color: #aebdd0;
+  margin-bottom: 0;
+}
+
+footer {
+  padding: 30px 20px;
+  text-align: center;
+  color: #91a1b5;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">FIVE<span>+</span></div>
+  <div class="subtitle">ENTERTAINMENT</div>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#schedule">What's On</a>
+  <a href="#shows">Programmes</a>
+</nav>
+
+<main>
+
+<h1>Welcome to Five</h1>
+
+<div class="player">
+  <div>
+    <div class="status">● CHANNEL PREVIEW</div>
+    <strong>FIVE</strong>
+    <p>Entertainment starts here.</p>
+  </div>
+</div>
+
+<h2 id="schedule">What's On</h2>
+
+<div class="programme">
+  <strong>Morning Entertainment</strong>
+  <p>Start your day with Five.</p>
+</div>
+
+<div class="programme">
+  <strong>Afternoon Shows</strong>
+  <p>Entertainment throughout the day.</p>
+</div>
+
+<div class="programme">
+  <strong>Evening Specials</strong>
+  <p>Shows, events and entertainment.</p>
+</div>
+
+<h2 id="shows">Coming Soon</h2>
+
+<div class="programme">
+  <strong>Five Original Shows</strong>
+  <p>Our very own entertainment programmes.</p>
+</div>
+
+</main>
+
+<footer>
+Five is an independent fictional entertainment channel.
+</footer>
+
+</body>
+</html>
